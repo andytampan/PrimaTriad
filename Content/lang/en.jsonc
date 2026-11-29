@@ -1,0 +1,18 @@
+{
+  "primatriad": {
+    "": "Prima Triad",
+    "description": "This mod introduce a  set of glyph which allow for the three family of atom to interact",
+    "permissions": {
+      "steeping": "Glyph of Steeping",
+      "sulfurization": "Glyph of Sulfurization",
+      "neutralization": "Glyph of Neutralization",
+      "triadicWheel": "Triadic Wheel"
+    },
+    "parts":{
+      "steeping": {"":"Glyph of Steeping", "description": "The glyph of steeping transmute the fragile atom and transfer its essence to the output salt"} ,
+      "sulfurization": {"":"Glyph of Sulfurization", "description": "The glyph of sulfurization take a pair of salt to create a duplicate of an animismus atom and quicksilver"},
+      "neutralization": {"":"Glyph of Neutralization", "description": "The glyph of neutralization allows the reversal of fragile atom back into a salt"},
+      "triadicWheel": {"":"Triadic Wheel", "description": "By using the triadic wheel, all of the various glyph using the power of primae can be used more optimally"}
+    }
+  }
+}

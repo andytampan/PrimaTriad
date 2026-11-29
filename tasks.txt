@@ -1,0 +1,7 @@
+* newMod -name "primatriad"
+* copy -toMod "primatriad" -from "D:\star\OPUS MAGNUM\primatriad\modMeta.jsonc"
+* copy -toMod "primatriad" -from "D:\star\OPUS MAGNUM\primatriad\bin\Debug\net10.0\primatriad.dll"
+* copy -toMod "primatriad" -from "D:\star\OPUS MAGNUM\primatriad\bin\Debug\net10.0\primatriad.pdb"
+* copy -toMod "primatriad" -from "D:\star\OPUS MAGNUM\primatriad\bin\Debug\net10.0\primatriad.xml"
+* copy -toMod "primatriad" -from "D:\star\OPUS MAGNUM\primatriad\Content"
+# * devMerge --onlyOnChange -id "primatriad" -nameOverride "DevLightning/DevLightning_primatriad.dll" --mergeXML

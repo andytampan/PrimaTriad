@@ -1,0 +1,14 @@
+{
+  "mod_id": "primatriad",
+  "version": "0.0.1",
+  "mod_page_url": "",
+  "dll": "primatriad.dll",
+  "authors": [],
+  "icon": "textures/primatriad/icon",
+  "mappings": "",
+  "dependencies": {
+    "quintessential_core": "[0.7.0,)",
+    "quintessential_data": "[0.7.0,)"
+  },
+  "conflicts": []
+}
